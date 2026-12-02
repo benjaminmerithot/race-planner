@@ -1,6 +1,6 @@
 # Coverage
 
-Upcoming races per state and province, from the build on 2026-11-30. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
+Upcoming races per state and province, from the build on 2026-12-02. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
 
 | Region | Halves | Fulls | With temps | All races |
 |---|---:|---:|---:|---:|
@@ -8,20 +8,20 @@ Upcoming races per state and province, from the build on 2026-11-30. Regions wit
 | AK | 9 | 8 | 14 | 14 |
 | AZ | 66 | 12 | 73 | 73 |
 | AR | 62 | 9 | 64 | 64 |
-| CA | 271 | 56 | 303 | 303 |
-| CO | 93 | 16 | 100 | 100 |
+| CA | 272 | 56 | 304 | 304 |
+| CO | 94 | 17 | 101 | 101 |
 | CT | 12 | 3 | 14 | 14 |
 | DE | 7 | 5 | 8 | 8 |
 | DC | 1 | 1 | 2 | 2 |
-| FL | 354 | 53 | 361 | 361 |
-| GA | 140 | 14 | 144 | 144 |
+| FL | 352 | 53 | 359 | 359 |
+| GA | 146 | 14 | 150 | 150 |
 | HI | 6 | 7 | 11 | 11 |
 | ID | 21 | 16 | 27 | 27 |
 | IL | 52 | 15 | 64 | 64 |
-| IN | 30 | 10 | 34 | 34 |
-| IA | 60 | 8 | 61 | 61 |
+| IN | 31 | 10 | 35 | 35 |
+| IA | 61 | 8 | 62 | 62 |
 | KS | 23 | 7 | 27 | 27 |
-| KY | 66 | 8 | 68 | 68 |
+| KY | 67 | 8 | 69 | 69 |
 | LA | 34 | 6 | 39 | 39 |
 | ME | 14 | 14 | 23 | 23 |
 | MD | 31 | 12 | 37 | 37 |
@@ -42,12 +42,12 @@ Upcoming races per state and province, from the build on 2026-11-30. Regions wit
 | OH | 75 | 23 | 83 | 83 |
 | OK | 87 | 9 | 87 | 87 |
 | OR | 33 | 12 | 38 | 38 |
-| PA | 65 | 24 | 74 | 74 |
+| PA | 68 | 24 | 77 | 77 |
 | RI | 10 | 6 | 13 | 13 |
 | SC | 40 | 8 | 42 | 42 |
-| SD | 3 | 4 | 7 | 7 |
-| TN | 69 | 10 | 72 | 72 |
-| TX | 355 | 64 | 373 | 373 |
+| SD | 4 | 4 | 8 | 8 |
+| TN | 70 | 10 | 73 | 73 |
+| TX | 359 | 65 | 377 | 377 |
 | UT | 48 | 20 | 58 | 58 |
 | VT | 10 | 6 | 12 | 12 |
 | VA | 62 | 15 | 68 | 68 |
@@ -68,4 +68,4 @@ Upcoming races per state and province, from the build on 2026-11-30. Regions wit
 | QC | 1 | 6 | 7 | 7 |
 | SK | 0 | 3 | 3 | 3 |
 | YT | 0 | 0 | 0 | 0 |
-| **Total** | 3090 | 750 | 3408 | 3408 |
+| **Total** | 3108 | 752 | 3426 | 3426 |
