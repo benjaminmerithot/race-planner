@@ -1,15 +1,15 @@
 # Coverage
 
-Upcoming races per state and province, from the build on 2026-12-04. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
+Upcoming races per state and province, from the build on 2026-12-05. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
 
 | Region | Halves | Fulls | With temps | All races |
 |---|---:|---:|---:|---:|
-| AL | 50 | 9 | 52 | 52 |
+| AL | 51 | 9 | 53 | 53 |
 | AK | 9 | 8 | 14 | 14 |
 | AZ | 69 | 12 | 76 | 76 |
 | AR | 62 | 9 | 64 | 64 |
-| CA | 279 | 56 | 311 | 311 |
-| CO | 99 | 18 | 106 | 106 |
+| CA | 281 | 56 | 313 | 313 |
+| CO | 98 | 18 | 105 | 105 |
 | CT | 12 | 3 | 14 | 14 |
 | DE | 7 | 5 | 8 | 8 |
 | DC | 1 | 1 | 2 | 2 |
@@ -24,7 +24,7 @@ Upcoming races per state and province, from the build on 2026-12-04. Regions wit
 | KY | 67 | 8 | 69 | 69 |
 | LA | 34 | 6 | 39 | 39 |
 | ME | 14 | 14 | 23 | 23 |
-| MD | 33 | 12 | 38 | 38 |
+| MD | 38 | 12 | 43 | 43 |
 | MA | 26 | 8 | 34 | 34 |
 | MI | 84 | 22 | 93 | 93 |
 | MN | 34 | 14 | 43 | 43 |
@@ -37,9 +37,9 @@ Upcoming races per state and province, from the build on 2026-12-04. Regions wit
 | NJ | 46 | 6 | 48 | 48 |
 | NM | 18 | 7 | 21 | 21 |
 | NY | 92 | 27 | 107 | 107 |
-| NC | 162 | 30 | 174 | 174 |
+| NC | 163 | 30 | 175 | 175 |
 | ND | 4 | 3 | 5 | 5 |
-| OH | 75 | 23 | 83 | 83 |
+| OH | 76 | 23 | 84 | 84 |
 | OK | 87 | 9 | 87 | 87 |
 | OR | 33 | 12 | 38 | 38 |
 | PA | 70 | 24 | 79 | 79 |
@@ -47,11 +47,11 @@ Upcoming races per state and province, from the build on 2026-12-04. Regions wit
 | SC | 43 | 8 | 45 | 45 |
 | SD | 4 | 4 | 8 | 8 |
 | TN | 71 | 10 | 74 | 74 |
-| TX | 380 | 65 | 398 | 398 |
-| UT | 48 | 20 | 58 | 58 |
+| TX | 385 | 65 | 403 | 403 |
+| UT | 49 | 21 | 59 | 59 |
 | VT | 10 | 6 | 12 | 12 |
 | VA | 62 | 15 | 68 | 68 |
-| WA | 124 | 32 | 134 | 134 |
+| WA | 125 | 32 | 134 | 134 |
 | WV | 10 | 7 | 13 | 13 |
 | WI | 48 | 23 | 56 | 56 |
 | WY | 1 | 4 | 4 | 4 |
@@ -68,4 +68,4 @@ Upcoming races per state and province, from the build on 2026-12-04. Regions wit
 | QC | 1 | 6 | 7 | 7 |
 | SK | 0 | 3 | 3 | 3 |
 | YT | 0 | 0 | 0 | 0 |
-| **Total** | 3213 | 757 | 3531 | 3531 |
+| **Total** | 3229 | 758 | 3546 | 3546 |
