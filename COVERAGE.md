@@ -1,6 +1,6 @@
 # Coverage
 
-Upcoming races per state and province, from the build on 2026-12-09. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
+Upcoming races per state and province, from the build on 2026-12-10. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
 
 | Region | Halves | Fulls | With temps | All races |
 |---|---:|---:|---:|---:|
@@ -8,12 +8,12 @@ Upcoming races per state and province, from the build on 2026-12-09. Regions wit
 | AK | 10 | 8 | 15 | 15 |
 | AZ | 69 | 12 | 76 | 76 |
 | AR | 58 | 8 | 60 | 60 |
-| CA | 279 | 56 | 310 | 310 |
-| CO | 96 | 18 | 103 | 103 |
+| CA | 281 | 57 | 311 | 311 |
+| CO | 97 | 18 | 104 | 104 |
 | CT | 12 | 3 | 14 | 14 |
 | DE | 6 | 4 | 7 | 7 |
 | DC | 1 | 1 | 2 | 2 |
-| FL | 366 | 52 | 374 | 374 |
+| FL | 377 | 54 | 385 | 385 |
 | GA | 155 | 14 | 159 | 159 |
 | HI | 6 | 7 | 11 | 11 |
 | ID | 21 | 16 | 27 | 27 |
@@ -24,9 +24,9 @@ Upcoming races per state and province, from the build on 2026-12-09. Regions wit
 | KY | 73 | 7 | 75 | 75 |
 | LA | 35 | 6 | 39 | 39 |
 | ME | 16 | 15 | 25 | 25 |
-| MD | 37 | 11 | 41 | 41 |
-| MA | 25 | 8 | 33 | 33 |
-| MI | 83 | 22 | 92 | 92 |
+| MD | 39 | 11 | 43 | 43 |
+| MA | 27 | 8 | 35 | 35 |
+| MI | 84 | 22 | 93 | 93 |
 | MN | 35 | 14 | 43 | 43 |
 | MS | 5 | 4 | 7 | 7 |
 | MO | 93 | 10 | 96 | 96 |
@@ -36,8 +36,8 @@ Upcoming races per state and province, from the build on 2026-12-09. Regions wit
 | NH | 5 | 5 | 10 | 10 |
 | NJ | 43 | 4 | 44 | 44 |
 | NM | 19 | 7 | 22 | 22 |
-| NY | 96 | 27 | 111 | 111 |
-| NC | 156 | 30 | 168 | 168 |
+| NY | 98 | 27 | 113 | 113 |
+| NC | 156 | 31 | 169 | 169 |
 | ND | 4 | 3 | 5 | 5 |
 | OH | 81 | 22 | 89 | 89 |
 | OK | 85 | 9 | 85 | 85 |
@@ -47,13 +47,13 @@ Upcoming races per state and province, from the build on 2026-12-09. Regions wit
 | SC | 42 | 8 | 44 | 44 |
 | SD | 5 | 4 | 8 | 8 |
 | TN | 68 | 10 | 72 | 72 |
-| TX | 382 | 63 | 402 | 402 |
-| UT | 47 | 21 | 57 | 57 |
-| VT | 11 | 6 | 13 | 13 |
-| VA | 59 | 15 | 66 | 66 |
-| WA | 128 | 32 | 136 | 136 |
+| TX | 384 | 65 | 404 | 404 |
+| UT | 48 | 21 | 58 | 58 |
+| VT | 12 | 6 | 14 | 14 |
+| VA | 63 | 15 | 70 | 70 |
+| WA | 129 | 32 | 137 | 137 |
 | WV | 10 | 7 | 13 | 13 |
-| WI | 49 | 24 | 57 | 57 |
+| WI | 50 | 24 | 58 | 58 |
 | WY | 1 | 4 | 4 | 4 |
 | AB | 2 | 2 | 2 | 2 |
 | BC | 2 | 3 | 5 | 5 |
@@ -68,4 +68,4 @@ Upcoming races per state and province, from the build on 2026-12-09. Regions wit
 | QC | 1 | 6 | 7 | 7 |
 | SK | 0 | 3 | 3 | 3 |
 | YT | 0 | 0 | 0 | 0 |
-| **Total** | 3219 | 751 | 3534 | 3534 |
+| **Total** | 3250 | 757 | 3565 | 3565 |
