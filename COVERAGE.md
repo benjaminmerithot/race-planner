@@ -1,27 +1,27 @@
 # Coverage
 
-Upcoming races per state and province, from the build on 2026-12-31. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
+Upcoming races per state and province, from the build on 2027-01-01. Regions with fewer than 3 halves: DC, WY, AB, BC, MB, NB, NL, NS, NT, NU, PE, QC, SK, YT.
 
 | Region | Halves | Fulls | With temps | All races |
 |---|---:|---:|---:|---:|
-| AL | 55 | 10 | 58 | 58 |
+| AL | 57 | 10 | 60 | 60 |
 | AK | 10 | 8 | 15 | 15 |
-| AZ | 64 | 12 | 71 | 71 |
-| AR | 66 | 8 | 68 | 68 |
-| CA | 277 | 57 | 307 | 307 |
+| AZ | 63 | 12 | 70 | 70 |
+| AR | 65 | 8 | 67 | 67 |
+| CA | 275 | 57 | 305 | 305 |
 | CO | 97 | 19 | 104 | 104 |
 | CT | 13 | 3 | 15 | 15 |
 | DE | 7 | 5 | 8 | 8 |
 | DC | 1 | 1 | 2 | 2 |
-| FL | 391 | 53 | 399 | 399 |
-| GA | 172 | 16 | 176 | 176 |
+| FL | 389 | 54 | 397 | 397 |
+| GA | 172 | 17 | 176 | 176 |
 | HI | 6 | 6 | 11 | 11 |
 | ID | 22 | 16 | 28 | 28 |
 | IL | 56 | 16 | 68 | 68 |
 | IN | 37 | 9 | 40 | 40 |
 | IA | 62 | 8 | 63 | 63 |
 | KS | 24 | 7 | 28 | 28 |
-| KY | 81 | 10 | 83 | 83 |
+| KY | 82 | 10 | 84 | 84 |
 | LA | 55 | 6 | 59 | 59 |
 | ME | 16 | 15 | 25 | 25 |
 | MD | 38 | 11 | 41 | 41 |
@@ -31,7 +31,7 @@ Upcoming races per state and province, from the build on 2026-12-31. Regions wit
 | MS | 4 | 4 | 7 | 7 |
 | MO | 89 | 10 | 92 | 92 |
 | MT | 29 | 16 | 30 | 30 |
-| NE | 33 | 7 | 36 | 36 |
+| NE | 34 | 8 | 37 | 37 |
 | NV | 38 | 11 | 42 | 42 |
 | NH | 6 | 5 | 11 | 11 |
 | NJ | 49 | 6 | 50 | 50 |
@@ -48,10 +48,10 @@ Upcoming races per state and province, from the build on 2026-12-31. Regions wit
 | SD | 5 | 4 | 8 | 8 |
 | TN | 88 | 10 | 92 | 92 |
 | TX | 383 | 67 | 404 | 404 |
-| UT | 67 | 25 | 77 | 77 |
+| UT | 68 | 25 | 78 | 78 |
 | VT | 13 | 6 | 15 | 15 |
-| VA | 77 | 19 | 84 | 84 |
-| WA | 124 | 33 | 133 | 133 |
+| VA | 78 | 19 | 85 | 85 |
+| WA | 123 | 33 | 133 | 133 |
 | WV | 10 | 7 | 13 | 13 |
 | WI | 52 | 25 | 60 | 60 |
 | WY | 2 | 4 | 5 | 5 |
@@ -68,4 +68,4 @@ Upcoming races per state and province, from the build on 2026-12-31. Regions wit
 | QC | 1 | 6 | 7 | 7 |
 | SK | 0 | 3 | 3 | 3 |
 | YT | 0 | 0 | 0 | 0 |
-| **Total** | 3423 | 783 | 3738 | 3738 |
+| **Total** | 3422 | 786 | 3738 | 3738 |
